@@ -13,9 +13,9 @@ my latest resume.
 
 ## 📫 Contact
 
--   📧 Email: atharvlokhande.09@gmail.com\
--   🔗 LinkedIn: https://www.linkedin.com/in/atharv-lokhande-8a743925b\
--   💻 GitHub: https://github.com/atharv-06\
+-   📧 Email: atharvlokhande.09@gmail.com
+-   🔗 LinkedIn: https://www.linkedin.com/in/atharv-lokhande-8a743925b
+-   💻 GitHub: https://github.com/atharv-06
 
 ------------------------------------------------------------------------
 
